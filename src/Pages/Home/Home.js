@@ -6,7 +6,6 @@ import Box from '@mui/material/Box';
 import Grid from '@mui/material/Grid';
 import { Element } from 'react-scroll';
 import Landing from './Landing';
-import Experience from './Experience';
 import Projects from '../Projects/Projects';
 import '../../App.css';
 
