@@ -78,14 +78,6 @@ function Landing() {
           </StyledIconButton>
           <StyledIconButton
             component={Link}
-            href="mailto:sghaeli@alum.ubc.ca"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <img src={process.env.PUBLIC_URL + '/email-icon.png'} alt="Email" style={{ width: isPhoneScreen ? '5vw' : '2.5vw' }} />
-          </StyledIconButton>
-          <StyledIconButton
-            component={Link}
             href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
